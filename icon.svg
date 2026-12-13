@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#123c35"/>
+<path d="M62 166h260v190H62z" fill="#fff"/>
+<path d="M322 222h88l58 66v68H322z" fill="#d7eee4"/>
+<path d="M348 244v56h86" fill="none" stroke="#123c35" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="192" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="82" font-weight="800" font-style="italic" fill="#123c35">BK</text>
+<path d="M112 292h162" stroke="#1d6657" stroke-width="10" stroke-linecap="round"/>
+<circle cx="154" cy="367" r="43" fill="#1d6657" stroke="#fff" stroke-width="17"/>
+<circle cx="386" cy="367" r="43" fill="#1d6657" stroke="#fff" stroke-width="17"/>
+</svg>
